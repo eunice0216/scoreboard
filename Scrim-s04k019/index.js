@@ -4,7 +4,7 @@ let homeEl = document.getElementById("home-el")
 let guestEl = document.getElementById("guest-el")
 
 function onehomebtn(){
-    home += 1
+    home += 4
     homeEl.innerText = home
 }
 
